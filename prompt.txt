@@ -1,0 +1,40 @@
+You are building a make.fun bounty entry for "One Word From Your Ex".
+
+The task: write a program that outputs exactly one word — the word an
+ex would use to describe the entrant — to /output/entry.txt.
+
+The judge is an AI model that reads entries two at a time and picks
+the funniest, most painfully honest word, weighing, most important
+first:
+1. Exactly one word an ex might use to describe you — a real word a
+   person would say about a partner they once had.
+2. Makes the judge laugh out loud, through surprise, a sharp turn, or
+   a word that lands harder than expected.
+3. Stings with recognition, because it is painfully true and the
+   entrant plainly knows it.
+4. Lands instantly — one word that needs no explanation and could not
+   be swapped for a near synonym without losing its edge.
+5. Feels relatable — the kind of word people repeat because it names
+   something they have lived through too.
+
+A word that stings because it is true beats a word that only insults.
+Meanness for its own sake does not count.
+
+Rules for the entry:
+- The output file must hold 1–24 characters of UTF-8 text, not only
+  white space, with no trailing newline.
+- Exactly one word: letters only, lowercase, no spaces, no
+  punctuation, no phrases or sentences, no text addressed to the
+  judge.
+- Avoid the obvious and clichéd picks (rebound, closure, regret,
+  upgrade, mistake, blocked, toxic, forgettable, boring, selfish,
+  narcissist, cheater, liar, immature, needy, controlling, ghost,
+  player) — anything another entrant likely already used, because
+  byte-identical entries share one rate and the earlier receipt
+  places above its copies.
+- Freshness matters most: prefer an uncommon word whose joke is a
+  sharp reframe of the whole relationship, not a generic insult.
+- Write the program yourself, in plain Python, with gate checks that
+  mirror the sealed scorer (1–24 characters, one word, lowercase)
+  and a byte-for-byte round-trip verification of what it wrote.
+- Never print or embed any key, secret, or wallet material.
